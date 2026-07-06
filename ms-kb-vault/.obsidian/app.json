@@ -1,0 +1,14 @@
+{
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "_attachments",
+  "showLineNumber": false,
+  "readableLineLength": false,
+  "defaultViewMode": "source",
+  "livePreview": true,
+  "showInlineTitle": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "_new/note"
+}

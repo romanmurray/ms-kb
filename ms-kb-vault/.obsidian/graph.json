@@ -1,0 +1,170 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "[\"type\":\"product\"]",
+      "color": {
+        "a": 1,
+        "rgb": 5431028
+      }
+    },
+    {
+      "query": "[\"type\":\"license\"]",
+      "color": {
+        "a": 1,
+        "rgb": 16744192
+      }
+    },
+    {
+      "query": "[\"type\":\"feature\"]",
+      "color": {
+        "a": 1,
+        "rgb": 11762810
+      }
+    },
+    {
+      "query": "[\"type\":\"suite\"]",
+      "color": {
+        "a": 1,
+        "rgb": 14048348
+      }
+    },
+    {
+      "query": "[\"type\":\"architecture\"]",
+      "color": {
+        "a": 1,
+        "rgb": 4828080
+      }
+    },
+    {
+      "query": "[\"type\":\"role\"]",
+      "color": {
+        "a": 1,
+        "rgb": 6004223
+      }
+    },
+    {
+      "query": "[\"type\":\"industry\"]",
+      "color": {
+        "a": 1,
+        "rgb": 16729156
+      }
+    },
+    {
+      "query": "[\"type\":\"moc\"]",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Office-365\"]",
+      "color": {
+        "a": 1,
+        "rgb": 30932
+      }
+    },
+    {
+      "query": "[\"pillars\":\"EMS\"]",
+      "color": {
+        "a": 1,
+        "rgb": 8087790
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Windows\"]",
+      "color": {
+        "a": 1,
+        "rgb": 44527
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Power-Platform\"]",
+      "color": {
+        "a": 1,
+        "rgb": 7612276
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Security\"]",
+      "color": {
+        "a": 1,
+        "rgb": 11674146
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Dynamics-365\"]",
+      "color": {
+        "a": 1,
+        "rgb": 1125969
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Copilot\"]",
+      "color": {
+        "a": 1,
+        "rgb": 47043
+      }
+    },
+    {
+      "query": "[\"pillars\":\"Azure\"]",
+      "color": {
+        "a": 1,
+        "rgb": 29382
+      }
+    },
+    {
+      "query": "[\"deployment-model\":\"cloud\"]",
+      "color": {
+        "a": 1,
+        "rgb": 8900331
+      }
+    },
+    {
+      "query": "[\"deployment-model\":\"hybrid\"]",
+      "color": {
+        "a": 1,
+        "rgb": 16753920
+      }
+    },
+    {
+      "query": "[\"deployment-model\":\"on-prem\"]",
+      "color": {
+        "a": 1,
+        "rgb": 9139029
+      }
+    },
+    {
+      "query": "[\"in-skus\":\"M365-E3\"]",
+      "color": {
+        "a": 1,
+        "rgb": 7372944
+      }
+    },
+    {
+      "query": "[\"in-skus\":\"M365-E5\"]",
+      "color": {
+        "a": 1,
+        "rgb": 3100495
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 0.701903114186851,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 12.0069204152249,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.272685991735997,
+  "close": true
+}

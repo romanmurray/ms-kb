@@ -1,0 +1,20 @@
+# Obsidian per-user state
+ms-kb-vault/.obsidian/workspace*
+ms-kb-vault/.obsidian/hotkeys.json
+ms-kb-vault/.obsidian/bookmarks.json
+ms-kb-vault/.obsidian/cache
+
+# Plugin/theme code never belongs in the repo — Obsidian offers to install
+# anything in community-plugins.json on first open. Only settings are tracked.
+ms-kb-vault/.obsidian/plugins/**
+!ms-kb-vault/.obsidian/plugins/dataview/
+!ms-kb-vault/.obsidian/plugins/dataview/data.json
+!ms-kb-vault/.obsidian/plugins/homepage/
+!ms-kb-vault/.obsidian/plugins/homepage/data.json
+ms-kb-vault/.obsidian/themes/**
+!ms-kb-vault/.obsidian/themes/Material Gruvbox/
+!ms-kb-vault/.obsidian/themes/Material Gruvbox/**
+ms-kb-vault/.obsidian/snippets/
+
+__pycache__/
+*.pyc
