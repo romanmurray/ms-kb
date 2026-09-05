@@ -1,6 +1,6 @@
 # Microsoft Knowledge Vault
 
-A dense, interlinked knowledge base covering Microsoft's commercial ecosystem — every major product, the features inside them, the license SKUs that sell them, and how all of it relates. Built as an Obsidian vault: ~430 notes wired together with typed links so the whole thing renders as one navigable graph.
+A dense, interlinked knowledge base covering Microsoft's commercial ecosystem — every major product, the features inside them, the license SKUs that sell them, and how all of it relates. Built as an Obsidian vault: roughly 400 notes wired together with typed links so the whole thing renders as one navigable graph.
 
 **This project is also a demonstration of producing serious reference material by orchestrating AI agents.** I directed the build; agents did the drafting, cross-validation, and maintenance under a defined schema and source-verification method. It's not perfect — Microsoft's licensing changes monthly and no snapshot survives contact with the next announcement — but it shows what a structured human-plus-agents workflow can produce.
 
